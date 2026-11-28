@@ -12,18 +12,18 @@ Write 'wipe' to wipe all tasks.
 Write 'quit' to quit program.""")
 
 while (1):
-    mode = input("Choose your operation:")
+    mode = input("Choose your operation: ")
     if mode == "add":
-        task_title = input("What is the name of the task?")
-        task_priority = input("What is the priority of the task?")
+        task_title = input("What is the name of the task? ")
+        task_priority = input("What is the priority of the task? ")
         add_task(task_title, task_priority)
         continue
     elif mode == "remove":
-        task_id = int(input("Enter the ID of the task you want to remove."))
+        task_id = int(input("Enter the ID of the task you want to remove: "))
         remove_task(task_id)
         continue
     elif mode == "complete":
-        task_id = int(input("Enter the ID of the completed task."))
+        task_id = int(input("Enter the ID of the completed task: "))
         complete_task(task_id)
         continue
     elif mode == "get":
