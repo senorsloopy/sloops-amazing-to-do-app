@@ -5,11 +5,8 @@ tasks = []
 def add_task(title, priority):
     id = 0
     if len(tasks) > 0:
-        for x in tasks:
-            if x["id"] >= id:
-                id += 1
-            else:
-                break
+        last_id = tasks[len(tasks) - 1]["id"]
+        id = last_id + 1
     else:
         pass
 
