@@ -45,7 +45,8 @@ def get_tasks():
         try:
             with open("tasks.json", "r") as t:
                 task_list = json.load(t)
-                print(task_list)
+                for x in task_list:
+                    print(f"ID: {x["id"]}, Task Name: {x["title"]}, Priority: {x["priority"]}, Completed: {x["completed"]}\n")
         except json.JSONDecodeError:
             print("You have no saved tasks!")
 
